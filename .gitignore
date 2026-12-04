@@ -1,0 +1,52 @@
+# Logs
+
+logs
+_.log
+npm-debug.log_
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+\*.local
+
+# Editor directories and files
+
+package-lock.json
+.vscode/_
+!.vscode/extensions.json
+.idea
+.DS_Store
+_.suo
+_.ntvs_
+_.njsproj
+_.sln
+\*.sw?
+.mcp.json
+.claude/*
+!.claude/agents/
+.claude/settings.local.json
+.env
+.env.local
+
+# Taruvi skills — fetched latest on every `npm install` (postinstall), never
+# committed, so installs stay reproducible and the tree never drifts.
+# context7-mcp and the .kiro/skills symlink are NOT Taruvi skills — they stay tracked.
+.agents/skills/
+.codex/skills/taruvi-*
+skills-lock.json
+
+# Codex subagents — generated from .claude/agents/*.md on every `npm install`
+# (postinstall, see scripts/generate-codex-agents.mjs). Source of truth is the
+# .md files; never hand-edit or commit the generated .toml.
+.codex/agents/
+
+# Auth secrets
+auth.json
+.codex/auth.json
+
+# Local Kiro/MCP config — holds real credentials once "setup taruvi" runs
+.kiro/settings/mcp.json
